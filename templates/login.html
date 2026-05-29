@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameMind – Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --neon:#00f5d4;--neon2:#ff006e;--neon3:#8338ec;
+    --bg:#030712;--card:#0d1117;--border:#1e293b;
+    --text:#e2e8f0;--muted:#64748b;
+  }
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:'Rajdhani',sans-serif;font-size:16px;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+    overflow:hidden;position:relative;
+  }
+
+  /* animated grid bg */
+  body::before{
+    content:'';position:fixed;inset:0;
+    background-image:
+      linear-gradient(rgba(0,245,212,.04) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(0,245,212,.04) 1px,transparent 1px);
+    background-size:40px 40px;
+    animation:gridShift 20s linear infinite;
+    pointer-events:none;
+  }
+  @keyframes gridShift{from{transform:translateY(0)}to{transform:translateY(40px)}}
+
+  /* floating particles */
+  .particles{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+  .p{
+    position:absolute;width:3px;height:3px;border-radius:50%;
+    background:var(--neon);opacity:.6;
+    animation:float var(--dur,8s) var(--delay,0s) linear infinite;
+  }
+  @keyframes float{
+    0%{transform:translateY(100vh) scale(0);opacity:0}
+    10%{opacity:.6}
+    90%{opacity:.6}
+    100%{transform:translateY(-10px) scale(1);opacity:0}
+  }
+
+  .container{
+    display:flex;gap:0;max-width:900px;width:95%;
+    background:var(--card);border:1px solid var(--border);
+    border-radius:24px;overflow:hidden;
+    box-shadow:0 0 60px rgba(0,245,212,.08),0 0 120px rgba(131,56,236,.05);
+    position:relative;z-index:10;
+    animation:slideUp .6s ease;
+  }
+  @keyframes slideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+  /* left panel */
+  .panel-left{
+    flex:1;background:linear-gradient(135deg,#0d1117 0%,#0a1628 50%,#0d1117 100%);
+    padding:50px 40px;display:flex;flex-direction:column;justify-content:center;
+    position:relative;overflow:hidden;
+  }
+  .panel-left::before{
+    content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;
+    background:conic-gradient(from 0deg,transparent 0%,rgba(0,245,212,.03) 25%,transparent 50%,rgba(131,56,236,.03) 75%,transparent 100%);
+    animation:spin 20s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .brand{position:relative;z-index:1}
+  .brand-icon{
+    width:64px;height:64px;border-radius:16px;
+    background:linear-gradient(135deg,var(--neon),var(--neon3));
+    display:flex;align-items:center;justify-content:center;
+    font-size:28px;margin-bottom:24px;
+    box-shadow:0 0 30px rgba(0,245,212,.4);
+  }
+  .brand h1{
+    font-family:'Orbitron',monospace;font-size:2rem;font-weight:900;
+    background:linear-gradient(135deg,var(--neon),#fff,var(--neon3));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    margin-bottom:8px;
+  }
+  .brand p{color:var(--muted);font-size:1rem;line-height:1.6}
+
+  .features{margin-top:40px;display:flex;flex-direction:column;gap:16px;position:relative;z-index:1}
+  .feat{
+    display:flex;align-items:center;gap:12px;
+    padding:12px 16px;border-radius:12px;
+    background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.05);
+  }
+  .feat-icon{font-size:1.3rem}
+  .feat-text{font-size:.9rem;color:var(--muted)}
+  .feat-text strong{color:var(--text)}
+
+  /* right panel – form */
+  .panel-right{flex:1;padding:50px 40px}
+  .tabs{display:flex;gap:4px;background:rgba(255,255,255,.04);border-radius:12px;padding:4px;margin-bottom:32px}
+  .tab{
+    flex:1;padding:10px;border:none;border-radius:9px;cursor:pointer;
+    font-family:'Rajdhani',sans-serif;font-size:.95rem;font-weight:600;
+    background:transparent;color:var(--muted);transition:.25s;
+  }
+  .tab.active{background:linear-gradient(135deg,var(--neon),var(--neon3));color:#000}
+
+  h2{font-family:'Orbitron',monospace;font-size:1.4rem;margin-bottom:6px;font-weight:700}
+  .subtitle{color:var(--muted);font-size:.9rem;margin-bottom:28px}
+
+  .form-group{margin-bottom:18px}
+  label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+  input{
+    width:100%;padding:12px 16px;background:rgba(255,255,255,.04);
+    border:1px solid var(--border);border-radius:10px;
+    color:var(--text);font-family:'Rajdhani',sans-serif;font-size:1rem;
+    outline:none;transition:.25s;
+  }
+  input:focus{border-color:var(--neon);box-shadow:0 0 0 3px rgba(0,245,212,.1)}
+  input::placeholder{color:var(--muted)}
+
+  .btn{
+    width:100%;padding:14px;border:none;border-radius:10px;cursor:pointer;
+    font-family:'Orbitron',monospace;font-size:.85rem;font-weight:700;letter-spacing:.1em;
+    background:linear-gradient(135deg,var(--neon),var(--neon3));color:#000;
+    position:relative;overflow:hidden;transition:.25s;margin-top:8px;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,245,212,.3)}
+  .btn:active{transform:translateY(0)}
+  .btn.loading{pointer-events:none;opacity:.7}
+  .btn::before{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(135deg,transparent,rgba(255,255,255,.2),transparent);
+    transform:translateX(-100%);
+  }
+  .btn:hover::before{animation:shine .5s ease}
+  @keyframes shine{to{transform:translateX(100%)}}
+
+  .demo-hint{
+    margin-top:16px;padding:12px 16px;border-radius:10px;
+    background:rgba(0,245,212,.05);border:1px solid rgba(0,245,212,.15);
+    font-size:.85rem;color:var(--muted);text-align:center;
+  }
+  .demo-hint strong{color:var(--neon)}
+
+  .msg{
+    margin-top:12px;padding:10px 14px;border-radius:8px;font-size:.88rem;
+    display:none;
+  }
+  .msg.error{background:rgba(255,0,110,.1);border:1px solid rgba(255,0,110,.3);color:#ff006e}
+  .msg.success{background:rgba(0,245,212,.1);border:1px solid rgba(0,245,212,.3);color:var(--neon)}
+
+  .form-panel{display:none}
+  .form-panel.active{display:block}
+</style>
+</head>
+<body>
+
+<div class="particles" id="particles"></div>
+
+<div class="container">
+  <div class="panel-left">
+    <div class="brand">
+      <div class="brand-icon">🎮</div>
+      <h1>GameMind</h1>
+      <p>AI-powered game recommendations personalised just for you.</p>
+    </div>
+    <div class="features">
+      <div class="feat">
+        <span class="feat-icon">🤖</span>
+        <div class="feat-text"><strong>ML Engine</strong> — TF-IDF + Cosine Similarity</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">🎯</span>
+        <div class="feat-text"><strong>Hybrid Filtering</strong> — Content + Collaborative</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">🔥</span>
+        <div class="feat-text"><strong>Trending</strong> — Bayesian Average Ranking</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">⭐</span>
+        <div class="feat-text"><strong>Personal Profile</strong> — Learn your taste</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel-right">
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('login')">Login</button>
+      <button class="tab" onclick="switchTab('register')">Register</button>
+    </div>
+
+    <!-- Login -->
+    <div class="form-panel active" id="loginPanel">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Sign in to your GameMind account</p>
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="loginUser" placeholder="Enter username" autocomplete="username">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="loginPass" placeholder="Enter password" autocomplete="current-password">
+      </div>
+      <button class="btn" onclick="doLogin()">ENTER THE MATRIX</button>
+      <div class="demo-hint">Demo → <strong>demo</strong> / <strong>demo123</strong></div>
+      <div class="msg" id="loginMsg"></div>
+    </div>
+
+    <!-- Register -->
+    <div class="form-panel" id="registerPanel">
+      <h2>Create Account</h2>
+      <p class="subtitle">Join GameMind and discover your next favourite game</p>
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="regUser" placeholder="Pick a username">
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="regEmail" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="regPass" placeholder="Create password">
+      </div>
+      <button class="btn" onclick="doRegister()">LAUNCH PROFILE</button>
+      <div class="msg" id="regMsg"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Particles
+const pc = document.getElementById('particles');
+for(let i=0;i<25;i++){
+  const p=document.createElement('div');p.className='p';
+  p.style.cssText=`left:${Math.random()*100}%;--dur:${6+Math.random()*10}s;--delay:${-Math.random()*10}s`;
+  if(Math.random()>.7)p.style.background='#8338ec';
+  if(Math.random()>.85)p.style.background='#ff006e';
+  pc.appendChild(p);
+}
+
+function switchTab(t){
+  document.querySelectorAll('.tab').forEach((b,i)=>b.classList.toggle('active',(i===0&&t==='login')||(i===1&&t==='register')));
+  document.getElementById('loginPanel').classList.toggle('active',t==='login');
+  document.getElementById('registerPanel').classList.toggle('active',t==='register');
+}
+
+function showMsg(id,text,type){
+  const el=document.getElementById(id);
+  el.textContent=text;el.className='msg '+type;el.style.display='block';
+}
+
+async function doLogin(){
+  const u=document.getElementById('loginUser').value;
+  const p=document.getElementById('loginPass').value;
+  if(!u||!p)return showMsg('loginMsg','Please fill all fields','error');
+  const btn=document.querySelector('#loginPanel .btn');
+  btn.classList.add('loading');btn.textContent='CONNECTING...';
+  const r=await fetch('/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,password:p})});
+  const d=await r.json();
+  if(d.success){showMsg('loginMsg','Access granted! Loading...','success');setTimeout(()=>location.href='/dashboard',800);}
+  else{showMsg('loginMsg',d.message,'error');btn.classList.remove('loading');btn.textContent='ENTER THE MATRIX';}
+}
+
+async function doRegister(){
+  const u=document.getElementById('regUser').value;
+  const e=document.getElementById('regEmail').value;
+  const p=document.getElementById('regPass').value;
+  if(!u||!e||!p)return showMsg('regMsg','Please fill all fields','error');
+  const btn=document.querySelector('#registerPanel .btn');
+  btn.classList.add('loading');btn.textContent='CREATING...';
+  const r=await fetch('/register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:u,email:e,password:p})});
+  const d=await r.json();
+  if(d.success){showMsg('regMsg',d.message,'success');setTimeout(()=>switchTab('login'),1500);}
+  else{showMsg('regMsg',d.message,'error');}
+  btn.classList.remove('loading');btn.textContent='LAUNCH PROFILE';
+}
+
+// Enter key support
+document.addEventListener('keydown',e=>{if(e.key==='Enter'){const active=document.querySelector('.form-panel.active');if(active.id==='loginPanel')doLogin();else doRegister();}});
+</script>
+</body>
+</html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Login - GameMind</title>
+</head>
+<body>
+  <h1>Login (test)</h1>
+  <form action="/dashboard" method="get">
+    <label>Username: <input type="text" name="username" value="demo"></label><br>
+    <label>Password: <input type="password" name="password" value="demo123"></label><br>
+    <button type="submit">Sign in</button>
+  </form>
+  <p>Use demo / demo123 for a quick check.</p>
+</body>
+</html>

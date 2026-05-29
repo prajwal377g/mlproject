@@ -1,0 +1,546 @@
+[
+  {
+    "id": 1,
+    "title": "Elden Ring",
+    "genre": [
+      "RPG",
+      "Action",
+      "Open World"
+    ],
+    "tags": [
+      "dark fantasy",
+      "souls-like",
+      "exploration",
+      "boss fights",
+      "multiplayer"
+    ],
+    "platform": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "rating": 9.5,
+    "votes": 52000,
+    "year": 2022,
+    "description": "A vast open-world action RPG set in a dark fantasy universe co-created with George R.R. Martin.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
+    "price": 59.99
+  },
+  {
+    "id": 2,
+    "title": "The Witcher 3",
+    "genre": [
+      "RPG",
+      "Open World",
+      "Adventure"
+    ],
+    "tags": [
+      "fantasy",
+      "story-rich",
+      "choices",
+      "quests",
+      "open world"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox",
+      "Switch"
+    ],
+    "rating": 9.8,
+    "votes": 89000,
+    "year": 2015,
+    "description": "Epic open-world RPG featuring monster hunter Geralt of Rivia in a war-ravaged world.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg",
+    "price": 39.99
+  },
+  {
+    "id": 3,
+    "title": "Counter-Strike 2",
+    "genre": [
+      "FPS",
+      "Competitive",
+      "Multiplayer"
+    ],
+    "tags": [
+      "tactical shooter",
+      "esports",
+      "team play",
+      "competitive",
+      "online"
+    ],
+    "platform": [
+      "PC"
+    ],
+    "rating": 8.2,
+    "votes": 120000,
+    "year": 2023,
+    "description": "The next evolution of CS:GO \u2014 globally popular tactical first-person shooter.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/f2/CS2_cover_art.jpg",
+    "price": 0.0
+  },
+  {
+    "id": 4,
+    "title": "Minecraft",
+    "genre": [
+      "Sandbox",
+      "Survival",
+      "Creative"
+    ],
+    "tags": [
+      "building",
+      "exploration",
+      "crafting",
+      "multiplayer",
+      "family"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "rating": 9.0,
+    "votes": 200000,
+    "year": 2011,
+    "description": "Build, explore, and survive in infinitely generated blocky worlds.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/51/Minecraft_cover.png",
+    "price": 26.95
+  },
+  {
+    "id": 5,
+    "title": "God of War Ragnar\u00f6k",
+    "genre": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "tags": [
+      "mythology",
+      "story-rich",
+      "combat",
+      "boss fights",
+      "single player"
+    ],
+    "platform": [
+      "PS5",
+      "PS4"
+    ],
+    "rating": 9.4,
+    "votes": 45000,
+    "year": 2022,
+    "description": "Kratos and Atreus journey through the nine realms facing Ragnar\u00f6k.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e8/God_of_War_Ragnar%C3%B6k_cover.jpg",
+    "price": 69.99
+  },
+  {
+    "id": 6,
+    "title": "Cyberpunk 2077",
+    "genre": [
+      "RPG",
+      "Open World",
+      "Action"
+    ],
+    "tags": [
+      "sci-fi",
+      "futuristic",
+      "story-rich",
+      "choices",
+      "open world"
+    ],
+    "platform": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "rating": 8.7,
+    "votes": 62000,
+    "year": 2020,
+    "description": "Open-world action RPG in a dystopian megacity where technology and humanity collide.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg",
+    "price": 49.99
+  },
+  {
+    "id": 7,
+    "title": "Stardew Valley",
+    "genre": [
+      "Simulation",
+      "RPG",
+      "Casual"
+    ],
+    "tags": [
+      "farming",
+      "relaxing",
+      "indie",
+      "multiplayer",
+      "story"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "rating": 9.2,
+    "votes": 75000,
+    "year": 2016,
+    "description": "Build the farm of your dreams in this charming indie farming RPG.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/Logo_of_Stardew_Valley.png",
+    "price": 14.99
+  },
+  {
+    "id": 8,
+    "title": "Apex Legends",
+    "genre": [
+      "Battle Royale",
+      "FPS",
+      "Multiplayer"
+    ],
+    "tags": [
+      "free-to-play",
+      "team play",
+      "competitive",
+      "fast-paced",
+      "esports"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox"
+    ],
+    "rating": 8.5,
+    "votes": 95000,
+    "year": 2019,
+    "description": "Free-to-play battle royale with unique hero abilities and fluid movement.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/2/26/Apex_legends_cover.jpg",
+    "price": 0.0
+  },
+  {
+    "id": 9,
+    "title": "Red Dead Redemption 2",
+    "genre": [
+      "Open World",
+      "Action",
+      "Adventure"
+    ],
+    "tags": [
+      "western",
+      "story-rich",
+      "exploration",
+      "cinematic",
+      "single player"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox"
+    ],
+    "rating": 9.7,
+    "votes": 70000,
+    "year": 2018,
+    "description": "An epic tale of life in America at the dawn of the modern era.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/4/44/Red_Dead_Redemption_II.jpg",
+    "price": 59.99
+  },
+  {
+    "id": 10,
+    "title": "Hollow Knight",
+    "genre": [
+      "Metroidvania",
+      "Platformer",
+      "Indie"
+    ],
+    "tags": [
+      "challenging",
+      "exploration",
+      "dark",
+      "atmospheric",
+      "boss fights"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox",
+      "Switch"
+    ],
+    "rating": 9.3,
+    "votes": 55000,
+    "year": 2017,
+    "description": "Explore a vast underground kingdom of insects in this challenging action-adventure.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/8/8b/Hollow_Knight_first_cover.jpg",
+    "price": 14.99
+  },
+  {
+    "id": 11,
+    "title": "League of Legends",
+    "genre": [
+      "MOBA",
+      "Strategy",
+      "Multiplayer"
+    ],
+    "tags": [
+      "competitive",
+      "team play",
+      "esports",
+      "strategy",
+      "free-to-play"
+    ],
+    "platform": [
+      "PC"
+    ],
+    "rating": 7.8,
+    "votes": 180000,
+    "year": 2009,
+    "description": "The world's most popular MOBA \u2014 battle across the Rift with 160+ champions.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/1/13/League_of_Legends_cover.jpg",
+    "price": 0.0
+  },
+  {
+    "id": 12,
+    "title": "Hades",
+    "genre": [
+      "Roguelike",
+      "Action",
+      "Indie"
+    ],
+    "tags": [
+      "roguelite",
+      "greek mythology",
+      "fast-paced",
+      "story-rich",
+      "challenging"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox",
+      "Switch"
+    ],
+    "rating": 9.4,
+    "votes": 48000,
+    "year": 2020,
+    "description": "Defy the god of the dead in this rogue-like dungeon crawler from Supergiant.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Hades_cover_art.jpg",
+    "price": 24.99
+  },
+  {
+    "id": 13,
+    "title": "Valorant",
+    "genre": [
+      "FPS",
+      "Tactical",
+      "Multiplayer"
+    ],
+    "tags": [
+      "tactical shooter",
+      "competitive",
+      "team play",
+      "esports",
+      "abilities"
+    ],
+    "platform": [
+      "PC"
+    ],
+    "rating": 8.3,
+    "votes": 88000,
+    "year": 2020,
+    "description": "5v5 character-based tactical shooter combining precise gunplay with agent abilities.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/8/84/Valorant_cover.jpg",
+    "price": 0.0
+  },
+  {
+    "id": 14,
+    "title": "Dark Souls III",
+    "genre": [
+      "RPG",
+      "Action",
+      "Soulslike"
+    ],
+    "tags": [
+      "challenging",
+      "dark fantasy",
+      "exploration",
+      "boss fights",
+      "multiplayer"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox"
+    ],
+    "rating": 9.1,
+    "votes": 44000,
+    "year": 2016,
+    "description": "The latest entry in the acclaimed Dark Souls series \u2014 intense, atmospheric, rewarding.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Dark_Souls_III_cover_art.jpg",
+    "price": 59.99
+  },
+  {
+    "id": 15,
+    "title": "Grand Theft Auto V",
+    "genre": [
+      "Open World",
+      "Action",
+      "Crime"
+    ],
+    "tags": [
+      "sandbox",
+      "multiplayer",
+      "crime",
+      "driving",
+      "story"
+    ],
+    "platform": [
+      "PC",
+      "PS5",
+      "PS4",
+      "Xbox"
+    ],
+    "rating": 9.0,
+    "votes": 150000,
+    "year": 2013,
+    "description": "Explore the vast, sun-soaked metropolis of Los Santos in this blockbuster open-world game.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
+    "price": 29.99
+  },
+  {
+    "id": 16,
+    "title": "Fortnite",
+    "genre": [
+      "Battle Royale",
+      "Shooter",
+      "Multiplayer"
+    ],
+    "tags": [
+      "free-to-play",
+      "building",
+      "competitive",
+      "casual",
+      "crossover"
+    ],
+    "platform": [
+      "PC",
+      "PS5",
+      "Xbox",
+      "Switch",
+      "Mobile"
+    ],
+    "rating": 7.5,
+    "votes": 200000,
+    "year": 2017,
+    "description": "Drop, build, and battle in the world's most popular battle royale phenomenon.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/7/72/Fortnite-season3-keyart.jpg",
+    "price": 0.0
+  },
+  {
+    "id": 17,
+    "title": "Disco Elysium",
+    "genre": [
+      "RPG",
+      "Adventure",
+      "Narrative"
+    ],
+    "tags": [
+      "story-rich",
+      "choices",
+      "dialogue",
+      "detective",
+      "indie"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox"
+    ],
+    "rating": 9.6,
+    "votes": 30000,
+    "year": 2019,
+    "description": "A groundbreaking detective RPG where every stat is a voice in your head.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/5b/Disco_Elysium.jpg",
+    "price": 39.99
+  },
+  {
+    "id": 18,
+    "title": "Celeste",
+    "genre": [
+      "Platformer",
+      "Indie",
+      "Puzzle"
+    ],
+    "tags": [
+      "challenging",
+      "pixel art",
+      "story",
+      "mental health",
+      "precision"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox",
+      "Switch"
+    ],
+    "rating": 9.2,
+    "votes": 35000,
+    "year": 2018,
+    "description": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/0/0f/Celeste_box_art.png",
+    "price": 19.99
+  },
+  {
+    "id": 19,
+    "title": "Among Us",
+    "genre": [
+      "Party",
+      "Social Deduction",
+      "Multiplayer"
+    ],
+    "tags": [
+      "social",
+      "deduction",
+      "casual",
+      "online",
+      "family"
+    ],
+    "platform": [
+      "PC",
+      "Switch",
+      "Mobile"
+    ],
+    "rating": 7.2,
+    "votes": 100000,
+    "year": 2018,
+    "description": "Work together to complete tasks \u2014 or deceive your crewmates as the Impostor.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/9a/Among_Us_cover_art.jpg",
+    "price": 5.0
+  },
+  {
+    "id": 20,
+    "title": "Sekiro: Shadows Die Twice",
+    "genre": [
+      "Action",
+      "Soulslike",
+      "Stealth"
+    ],
+    "tags": [
+      "challenging",
+      "samurai",
+      "boss fights",
+      "precise combat",
+      "single player"
+    ],
+    "platform": [
+      "PC",
+      "PS4",
+      "Xbox"
+    ],
+    "rating": 9.3,
+    "votes": 38000,
+    "year": 2019,
+    "description": "Carve your own path in Sengoku-era Japan as the one-armed wolf shinobi.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/6e/Sekiro_art.jpg",
+    "price": 59.99
+  }
+]
